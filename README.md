@@ -1,16 +1,64 @@
-## Hi there 👋
+📍 Hey, I’m Hamza John (RavenPHP)
 
-<!--
-**RavenPHP/RavenPHP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full-Stack Developer | ⚙️ Software Engineer | 🔌 Plugin Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m a developer who enjoys building things, experimenting with technologies, and turning ideas into working software.
+
+I work across different areas of development, including web applications, backend systems, custom plugins, automation, and software engineering. I enjoy taking on different challenges and learning something new with every project.
+
+⸻
+
+🚀 What I Do
+
+* 🌐 Full-Stack Web Development
+* 🔌 Custom Plugin Development
+* ⚙️ Backend Development & API Integration
+* 🖥️ Software & Application Development
+* 🤖 Discord Bots & Automation
+* 🎮 Game Server Development
+* 🧰 Developer Tools & Open Source Projects
+
+🛠️ Technologies & Tools
+
+💻 Programming Languages
+
+PHP JavaScript TypeScript Python Java HTML5 CSS3 and more 
+
+⚡ Frameworks & Platforms
+
+Node.js React MySQL MongoDB PocketMine-MP Spigot
+
+🔧 Tools & Environment
+
+Git GitHub VS Code Linux Docker
+
+⸻
+
+📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=RavenPHP&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RavenPHP&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+⸻
+
+🐍 Contribution Activity
+
+⸻
+
+🌐 Connect With Me
+
+* 🐙 GitHub: @RavenPHP
+
+⸻
+
+💭 A Little About My Mindset
+
+“The best way to understand something is to build it yourself.”
+
+⚡ Build. Experiment. Break things. Fix them. Repeat.
+
+Thanks for visiting my profile! 🖤
