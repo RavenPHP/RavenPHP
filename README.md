@@ -52,8 +52,16 @@ Git GitHub VS Code Linux Docker
 🌐 Connect With Me
 
 * 🐙 GitHub: @RavenPHP
-* 🐞 Instagram: @_hamza_john_ 
+* 
+<p align="center">
 
+  <a href="https://www.instagram.com/_hamza_john_/">
+
+    <img src="https://img.shields.io/badge/Instagram-_hamza__john_-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+
+  </a>
+
+</p>
 ⸻
 
 💭 A Little About My Mindset
