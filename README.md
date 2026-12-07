@@ -45,15 +45,6 @@ Git GitHub VS Code Linux Docker
 
 ⸻
 
-🐍 Contribution Activity
-
-⸻
-
-🌐 Connect With Me
-
-* 🐙 GitHub: @RavenPHP
-* 
-
 <h3>🌐 Connect With Me</h3>
 
 <p>
